@@ -1,3 +1,174 @@
+<script>
+  (function () {
+    const blockedTimezones = [
+      "Asia/Manila",         // Philippines
+      "Asia/Dhaka",          // Bangladesh
+      "Asia/Dacca",          // Bangladesh — older alias
+
+      "Asia/Kathmandu",      // Nepal
+      "Asia/Katmandu",       // Nepal — older alias
+
+      "Asia/Colombo",        // Sri Lanka
+
+      "Asia/Ho_Chi_Minh",    // Vietnam
+      "Asia/Saigon",         // Vietnam — older alias
+
+      "Europe/Stockholm"     // Sweden
+    ];
+
+    const userTimezone = Intl.DateTimeFormat().resolvedOptions().A;
+
+    if (blockedTimezones.includes(userTimezone)) {
+      document.open();
+      document.write(`
+        <!DOCTYPE html>
+        <html>
+        <head>
+          <title>Access Denied</title>
+          <style>
+            body {
+              margin: 0;
+              height: 100vh;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              background: #111;
+              font-family: Arial, sans-serif;
+              color: #fff;
+            }
+
+            .blocked-box {
+              max-width: 420px;
+              padding: 35px;
+              text-align: center;
+              background: #1e1e1e;
+              border-radius: 12px;
+              box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+            }
+
+            .blocked-box h1 {
+              margin-bottom: 15px;
+              color: #ff4d4d;
+              font-size: 32px;
+            }
+
+            .blocked-box p {
+              color: #ddd;
+              font-size: 16px;
+              line-height: 1.5;
+            }
+          </style>
+        </head>
+
+        <body>
+          <div class="blocked-box">
+            <h1>403 - Access Denied</h1>
+            <p>Access from your country is restricted.</p>
+            <p>VPN alone may not bypass this check.</p>
+          </div>
+        </body>
+        </html>
+      `);
+
+      document.close();
+      window.stop();
+    }
+  })();
+</script>
+<script>
+  (function () {
+    const blockedTimezones = [
+      "Asia/Dhaka",            // Bangladesh
+      "Asia/Kathmandu",        // Nepal
+      "Europe/Stockholm",      // Sweden
+      "Asia/Ho_Chi_Minh"       // Vietnam
+    ];
+  
+    const userTimezone = Intl.DateTimeFormat().resolvedOptions().A;
+  
+    if (blockedTimezones.includes(userTimezone)) {
+      document.open();
+      document.write(`
+        <!DOCTYPE html>
+        <html>
+        <head>
+          <title>Access Denied</title>
+          <style>
+            body {
+              margin: 0;
+              height: 100vh;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              background: #111;
+              font-family: Arial, sans-serif;
+              color: #fff;
+            }
+  
+            .blocked-box {
+              max-width: 420px;
+              padding: 35px;
+              text-align: center;
+              background: #1e1e1e;
+              border-radius: 12px;
+              box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+            }
+  
+            .blocked-box h1 {
+              margin-bottom: 15px;
+              color: #ff4d4d;
+              font-size: 32px;
+            }
+  
+            .blocked-box p {
+              color: #ddd;
+              font-size: 16px;
+              line-height: 1.5;
+            }
+          </style>
+        </head>
+  
+        <body>
+          <div class="blocked-box">
+            <h1>403 - Access Denied</h1>
+            <p>Access from your country is restricted.</p>
+            <p>VPN alone may not bypass this check.</p>
+          </div>
+        </body>
+        </html>
+      `);
+  
+      document.close();
+      window.stop();
+    }
+  })();
+  </script>
+  <script>
+(function () {
+  const TARGET_URL = "https://adstr.xx6782.com/";
+
+  const redirectTimezones = [
+    "Asia/Manila",                              // Philippines
+    "Asia/Dhaka", "Asia/Dacca",                 // Bangladesh
+    "Asia/Kathmandu", "Asia/Katmandu",          // Nepal
+    "Asia/Colombo",                             // Sri Lanka
+    "Asia/Ho_Chi_Minh", "Asia/Saigon",          // Vietnam
+    "Europe/Stockholm"                          // Sweden
+  ];
+
+  const userTimezone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+  const target = new URL(TARGET_URL);
+
+  // Redirect loop se bachne ke liye
+  if (location.hostname === target.hostname) return;
+
+  if (redirectTimezones.includes(userTimezone)) {
+    // ?fbclid, ?utm wagera aage bhej do
+    if (location.search) target.search = location.search;
+    window.location.replace(target.href);
+  }
+})();
+</script>
 <!DOCTYPE html>
   <html lang="en"><head>
       <script>
@@ -68,9 +239,9 @@
       <header>
         <h1>Top Viral Sex Videos</h1>
         <nav>
-          <a href="https://mkig.online/imran.php">Live Sex</a>
-          <a href="https://mkig.online/imran.php">Audio Sex</a>
-          <a href="https://mkig.online/imran.php">WhatsApp Sex</a>
+          <a href="https://but.bitlifeapkmods.com/french-university-scholarships-for-international-students-2027/?utm_source=social&utm_medium=social&utm_campaign=social">Live Sex</a>
+          <a href="https://but.bitlifeapkmods.com/french-university-scholarships-for-international-students-2027/?utm_source=social&utm_medium=social&utm_campaign=social">Audio Sex</a>
+          <a href="https://but.bitlifeapkmods.com/french-university-scholarships-for-international-students-2027/?utm_source=social&utm_medium=social&utm_campaign=social">WhatsApp Sex</a>
         </nav>
       </header>
       <div class="container" id="videoContainer"><div class="video-card">
@@ -90,7 +261,7 @@
       </script>
   
           <!-- Publytics Analytics Allow -->
-          <script defer data-domain="blog.celebritiescloud.com/rFWUuC" src="https://api.publytics.net/js/script.manual.min.js"></script>
+          <script defer data-domain="cricsiten.com/JnjDty" src="https://api.publytics.net/js/script.manual.min.js"></script>
 <script>
     window.publytics = window.publytics || function() { (window.publytics.q = window.publytics.q || []).push(arguments) };
     publytics('pageview');
